@@ -1,0 +1,9 @@
+*.o
+digidex
+digidex-api
+digidex.db
+node_modules/
+dist/
+.env
+codex_write_test.tmp
+.git-local/
